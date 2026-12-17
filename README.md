@@ -1,15 +1,6 @@
-# Olti Kenga — project portfolio
+# Olti Kenga - Project Portfolio
 
 One public portfolio, separate project repositories. Plain HTML/CSS/JavaScript, no build or npm dependencies.
-
-## Preview
-Open `index.html` locally in a browser. Search and filters work offline; case studies use `project.html?id=...`.
-
-## Publish
-1. Create (or reuse) the public repository `Oltikng/oltikng.github.io`.
-2. Upload the contents of this folder to the repository root, not the ZIP or the containing folder. Keep existing unrelated repositories intact. Back up any existing portfolio before replacing files.
-3. In repository Settings > Pages, choose Deploy from a branch, main, / (root), and Save.
-4. Check Actions and open https://oltikng.github.io/ after successful deployment.
 
 ## Maintain the portfolio
 Edit `projects.js`. Every project has a unique `id` and its own case-study URL. Copy an existing object to add another project. Categories and search update automatically. Replace the starter text with verified implementation details and actual results.
